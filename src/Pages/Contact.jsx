@@ -101,6 +101,7 @@ export default function Contact() {
           </div>
 
           {/* Map */}
+          {/* ////// */}
           <div className="mt-6">
             <h4 className="font-semibold text-gray-900 dark:text-white">Location Map</h4>
             <div className="mt-2 w-full h-56 bg-gray-300 dark:bg-gray-700 rounded-lg flex items-center justify-center">
